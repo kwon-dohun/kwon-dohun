@@ -1,21 +1,17 @@
-# Welcome to my world 👽
+# Dohun Kwon
 
+ITM student at SeoulTech. I build web and mobile products, with an interest in product design, personalization, and turning prototypes into services.
 
+## Selected projects
 
-- 🎓 ITM Student at SeoulTech
-- 📧 Email: dhkwon0901@gamil.com
+| Project | Description |
+| --- | --- |
+| [BraveCare](https://github.com/kwon-dohun/BraveCare) | A post-discharge recovery and family care service |
+| [Fresh Scanner](https://github.com/kwon-dohun/fresh-scanner) | An Android prototype for camera-based produce assessment |
+| [UCC](https://github.com/kwon-dohun/ucc-web) | A campus club and student organization management web app |
+| [Vimo](https://github.com/kwon-dohun/vimo) | An experimental workspace for turning short-form content into Markdown notes |
+| [WalkHere](https://github.com/kwon-dohun/walkhere) | A walking-route web app for Korean film and drama locations |
 
-<!--
-**kwon-dohun/kwon-dohun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Interests
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Product engineering · UI/UX · Recommendation systems · Reusable development tools
